@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+mne
+tensorflow
+streamlit
+plotly
+pyserial
